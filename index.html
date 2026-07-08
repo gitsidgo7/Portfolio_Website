@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Siddhesh Dev — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Editor-style top bar acts as the site nav -->
+  <header class="editor-window" id="top">
+    <div class="editor-titlebar">
+      <div class="dots"><span></span><span></span><span></span></div>
+      <span class="titlebar-label">portfolio.dev — siddhesh </span>
+    </div>
+    <nav class="tab-bar">
+      <button class="tab active" data-target="hero">about.js</button>
+      <button class="tab" data-target="projects">projects.js</button>
+      <button class="tab" data-target="skills">skills.js</button>
+      <button class="tab" data-target="contact">contact.js</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="section" id="hero">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="content">
+        <p class="eyebrow">// about.js</p>
+        <h1 class="terminal-heading">
+          <span class="prompt">&gt;</span>
+          <span id="typed-text"></span><span class="cursor">▌</span>
+        </h1>
+        <p class="lead">
+          C# &amp; .NET developer in training, building toward clean, object-oriented software.
+          Currently shipping small web projects while working through OOP fundamentals.
+        </p>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary" data-target="projects">View projects</a>
+          <a href="#contact" class="btn btn-ghost" data-target="contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="content">
+        <p class="eyebrow">// projects.js</p>
+        <h2 class="section-title">Selected projects</h2>
+        <div class="project-grid">
+
+          <article class="project-card">
+            <div class="card-head">
+              <span class="file-icon">◆</span>
+              <span class="file-name">personal-portfolio</span>
+            </div>
+            <p class="card-desc">This site. A responsive portfolio with an editor-inspired UI and scroll-triggered reveal animations.</p>
+            <div class="tag-row">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-head">
+              <span class="file-icon">◆</span>
+              <span class="file-name">todo-web-app</span>
+            </div>
+            <p class="card-desc">A CRUD to-do list with local storage persistence, built mobile-first with a clean, distraction-free UI.</p>
+            <div class="tag-row">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="card-head">
+              <span class="file-icon">◆</span>
+              <span class="file-name">simple-ecommerce-page</span>
+            </div>
+            <p class="card-desc">A product listing and cart interface with dynamic rendering and state management, styled with Bootstrap.</p>
+            <div class="tag-row">
+              <span class="tag">React.js</span><span class="tag">Bootstrap</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="content">
+        <p class="eyebrow">// skills.js</p>
+        <h2 class="section-title">Currently working with</h2>
+        <ul class="skills-list">
+          <li><span class="key">"languages"</span>: <span class="val">["C#", "JavaScript", "HTML", "CSS"]</span></li>
+          <li><span class="key">"learning"</span>: <span class="val">["OOP", ".NET", "React"]</span></li>
+          <li><span class="key">"tools"</span>: <span class="val">["Git", "GitHub", "VS Code"]</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="gutter" aria-hidden="true"></div>
+      <div class="content">
+        <p class="eyebrow">// contact.js</p>
+        <h2 class="section-title">Let's connect</h2>
+        <p class="lead">Open to internships, junior roles, and collaboration on beginner-friendly projects.</p>
+        <div class="contact-links">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=panchalsiddhesh31@gmail.com&su=Portfolio%20Contact" target="_blank" rel="noopener" class="btn btn-primary">Email me</a>
+          <a href="https://github.com/gitsidgo7" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+          <a href="https://www.linkedin.com/in/siddhesh-panchal-2807ab37a/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>// built with HTML, CSS &amp; JavaScript — updated 2026</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
